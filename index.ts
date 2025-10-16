@@ -1,4 +1,4 @@
-import { Handler } from 'hydrooj';
+import { Context, Handler } from 'hydrooj';
 
 declare module 'hydrooj' {
     interface UI {
@@ -19,7 +19,7 @@ class Ladder2025Handler extends Handler {
 }
 
 // 插件入口函数
-export async function apply(ctx: any) {
+export async function apply(ctx: Context) {
     // 注册路由：/board/2025 显示天梯赛排行榜
     ctx.Route('ladder_2025', '/board/2025', Ladder2025Handler);
     

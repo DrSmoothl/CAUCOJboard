@@ -5,5 +5,7 @@
   "description": "2025年天梯赛排行榜展示插件",
   "author": "CAUCOJ",
   "license": "MIT",
-  "dependencies": {}
+  "dependencies": {
+    "hydrooj": "5.0.0-beta.9"
+  }
 }
