@@ -1,0 +1,9 @@
+{
+  "name": "@hydrooj/ladder-2025",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "description": "2025年天梯赛排行榜展示插件",
+  "author": "CAUCOJ",
+  "license": "MIT",
+  "dependencies": {}
+}
